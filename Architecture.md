@@ -1,6 +1,6 @@
 ## Project architecture
 
-## Directory Structure
+## Repo Structure
 ```
 .
 ├── src
