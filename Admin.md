@@ -1,5 +1,5 @@
-# Year Plan
+## Year Plan
 
-# Sprint Structure
+## Sprint Structure
 
-# Ticket Lifecycle
+## Ticket Lifecycle
