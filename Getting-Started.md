@@ -21,4 +21,3 @@ To get started with the project, follow these steps:
 3. Start the development server with `pnpm dev`. This will serve your app on `http://localhost:3000`.
 
 Remember to check the `README.md` file in the repository for more detailed instructions and guidelines.
-
