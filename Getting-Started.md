@@ -1,17 +1,19 @@
-## Welcome to the WDCC UABC Project!
-As a new developer on the team, you'll need to set up your environment with the following software:
+As a new developer on the team, here are some resources to get you started:
 
+### What software do I need to install?
 1. **[Node.js](https://nodejs.org/en/download)**: Ensure you have the latest LTS version installed, as Next.js is a Node-based framework.
 2. **[Git](https://git-scm.com/downloads)**: Version control is crucial, so install Git for repository management.
 3. **[Visual Studio Code](https://code.visualstudio.com/download) (or your preferred IDE)**: VS Code is recommended for its excellent support for JavaScript and React.
 4. **[pnpm](https://pnpm.io/installation)**: While npm is bundled with Node.js, we use `pnpm` for its efficiency.
 
-Additionally, if you're using VSCode, here are some recommended extensions.
+### What extensions do I need?
+If you're using VSCode, here are some recommended extensions.
 * [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [TailwindCSS Intellisense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
 
 
+### How to run the project?
 To get started with the project, follow these steps:
 
 1. Clone the repository using `git clone https://github.com/UoaWDCC/uabc-portal.git`.
