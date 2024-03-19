@@ -21,6 +21,7 @@ To get started with the project, follow these steps:
 
 Remember to check the `README.md` file in the repository for more detailed instructions and guidelines.
 
+***
 ## Version control
 
 Have a look at the following to learn about the GitHub flow branching strategy. How to create a branch and merge that branch into main.\
@@ -29,6 +30,7 @@ Have a look at the following to learn about the GitHub flow branching strategy. 
 You can also use this cheat sheet to learn about git commands.
 https://education.github.com/git-cheat-sheet-education.pdf
 
+***
 ## Useful Resources
 ### Tech Stack
 - [Next.js 14 (App Router)](https://nextjs.org/)
