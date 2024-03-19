@@ -1,1 +1,14 @@
-Design here
+## Colour Palette
+`primary`: ![#primary](https://via.placeholder.com/15/3767AF/000000?text=), \
+`primary-foreground` ![#primary](https://via.placeholder.com/15/fafafa/000000?text=)
+
+`secondary` ![#secondary](https://via.placeholder.com/15/dce1e9/000000?text=) \
+`secondary-foreground` ![#secondary-foreground](https://via.placeholder.com/15/0d0d0d/000000?text=)
+
+`tertiary` ![#tertiary](https://via.placeholder.com/15/667997/000000?text=) \
+`tertiary-foreground` ![#tertiary](https://via.placeholder.com/15/fafafa/000000?text=)
+
+`neutral` ![#neutral](https://via.placeholder.com/15/d1d1d1/000000?text=)
+
+`destructive` ![#destructive](https://via.placeholder.com/15/af3737/000000?text=) \
+`destructive-foreground` ![#destructive-foreground](https://via.placeholder.com/15/fafafa/000000?text=)
