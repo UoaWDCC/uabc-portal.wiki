@@ -21,3 +21,11 @@ To get started with the project, follow these steps:
 3. Start the development server with `pnpm dev`. This will serve your app on `http://localhost:3000`.
 
 Remember to check the `README.md` file in the repository for more detailed instructions and guidelines.
+
+## Version control
+
+Have a look at the following to learn about the GitHub flow branching strategy. How to create a branch and merge that branch into main.
+[Github flow](https://docs.github.com/en/get-started/using-github/github-flow)
+
+You can also use this cheat sheet to learn about git commands.
+https://education.github.com/git-cheat-sheet-education.pdf
