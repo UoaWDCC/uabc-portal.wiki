@@ -6,4 +6,5 @@
 - [Tanstack Query](https://tanstack.com/query/latest)
 - [Zustand](https://docs.pmnd.rs/zustand/getting-started/introduction)
 
+### Component Documentation
 - [Storybook](https://storybook.js.org/docs/writing-stories)
