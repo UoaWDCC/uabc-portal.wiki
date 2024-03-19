@@ -1,5 +1,4 @@
-As a new developer on the team, here are some resources to get you started:
-
+## Installation and Setup
 ### What software do I need to install?
 1. **[Node.js](https://nodejs.org/en/download)**: Ensure you have the latest LTS version installed, as Next.js is a Node-based framework.
 2. **[Git](https://git-scm.com/downloads)**: Version control is crucial, so install Git for repository management.
