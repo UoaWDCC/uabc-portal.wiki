@@ -1,6 +1,6 @@
 ## Project architecture
 
-## Repo Structure
+## Repository Structure
 ```
 .
 ├── src
@@ -27,3 +27,5 @@
 ├── package.json
 └── pnpm-lock.yaml
 ```
+
+## Rationale
