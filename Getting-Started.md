@@ -29,3 +29,17 @@ Have a look at the following to learn about the GitHub flow branching strategy. 
 
 You can also use this cheat sheet to learn about git commands.
 https://education.github.com/git-cheat-sheet-education.pdf
+
+## Useful Resources
+### Tech Stack
+- [Next.js 14 (App Router)](https://nextjs.org/)
+- [React](https://react.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Zustand](https://docs.pmnd.rs/zustand/getting-started/introduction)
+- [Tanstack Query](https://tanstack.com/query/latest)
+
+- [Prisma](https://www.prisma.io/docs)
+- [NextAuth](https://next-auth.js.org/)
+
+### Component Documentation
+- [Storybook](https://storybook.js.org/docs/writing-stories)
