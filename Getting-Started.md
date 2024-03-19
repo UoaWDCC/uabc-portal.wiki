@@ -44,3 +44,7 @@ https://education.github.com/git-cheat-sheet-education.pdf
 
 ### Component Documentation
 - [Storybook](https://storybook.js.org/docs/writing-stories)
+
+### Coding guidelines
+- [Naming Conventions](https://github.com/kettanaito/naming-cheatsheet)
+- [React best practices and design principles](https://alexkondov.com/tao-of-react/#name-components)
