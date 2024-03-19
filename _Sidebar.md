@@ -1,0 +1,6 @@
+- [Home](https://github.com/UoaWDCC/uabc-portal/wiki)
+- [Getting Started](https://github.com/UoaWDCC/uabc-portal/wiki/Getting-Started)
+- [Requirements](https://github.com/UoaWDCC/uabc-portal/wiki/Requirements)
+- [Admin](https://github.com/UoaWDCC/uabc-portal/wiki/Admin)
+- [Architecture](https://github.com/UoaWDCC/uabc-portal/wiki/Architecture)
+- [Design](https://github.com/UoaWDCC/uabc-portal/wiki/Design)
