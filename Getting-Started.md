@@ -5,6 +5,12 @@
 3. **[Visual Studio Code](https://code.visualstudio.com/download) (or your preferred IDE)**: VS Code is recommended for its excellent support for JavaScript and React.
 4. **[pnpm](https://pnpm.io/installation)**: While npm is bundled with Node.js, we use `pnpm` for its efficiency.
 
+Recommended Software:
+### Github Desktop / GitKraken
+https://desktop.github.com
+https://www.gitkraken.com
+Optionally, you can install either Github Desktop or GitKraken for easy version control through a GUI
+
 ### What extensions should I get?
 If you're using VSCode, here are some recommended extensions.
 * [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
