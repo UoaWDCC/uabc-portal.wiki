@@ -1,24 +1,25 @@
 ## Installation and Setup
-### What software do I need to install?
-1. **[Node.js](https://nodejs.org/en/download)**: Ensure you have the latest LTS version installed, as Next.js is a Node-based framework.
-2. **[Git](https://git-scm.com/downloads)**: Version control is crucial, so install Git for repository management.
-3. **[Visual Studio Code](https://code.visualstudio.com/download) (or your preferred IDE)**: VS Code is recommended for its excellent support for JavaScript and React.
-4. **[pnpm](https://pnpm.io/installation)**: While npm is bundled with Node.js, we use `pnpm` for its efficiency.
+### [Node.js](https://nodejs.org/en/download)
+Ensure you have the latest LTS version installed, as Next.js is a Node-based framework.
 
-## Recommended Software:
-### Github Desktop / GitKraken
-https://desktop.github.com
-https://www.gitkraken.com
-Optionally, you can install either Github Desktop or GitKraken for easy version control through a GUI
+### [Git](https://git-scm.com/downloads)
+Version control is crucial, so install Git for repository management.
 
-### What extensions should I get?
-If you're using VSCode, here are some recommended extensions.
+### [Visual Studio Code](https://code.visualstudio.com/download) (or your preferred IDE)
+VS Code is recommended for its excellent support for JavaScript and React.
+
+**If you're using VSCode, also install the following recommended extensions.**
 * [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [TailwindCSS Intellisense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
 
+### [pnpm](https://pnpm.io/installation)
+While npm is bundled with Node.js, we use `pnpm` for its efficiency.
 
-### How to run the project?
+### [Github Desktop](https://desktop.github.com) / [GitKraken](https://www.gitkraken.com) (OPTIONAL)
+You can install either Github Desktop or GitKraken. These programs allow you to easily do version control without the CLI.
+
+## How to run the project?
 To get started with the project, follow these steps:
 
 1. Clone the repository using `git clone https://github.com/UoaWDCC/uabc-portal.git`.
