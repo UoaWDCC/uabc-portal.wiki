@@ -6,7 +6,8 @@ The purpose of this wiki is to support future teams (and future us) to maintain 
 > The goal of this project is to build an Event Registration and Payment Portal for UABC (University of Auckland Badminton Club)
 
 ### Client:
-The University of Auckland Badminton Club
+> The University of Auckland Badminton Club (UABC) is a club dedicated to bringing people interested in badminton together. Their mission is to maintain and provide a diverse and engaging badminton experience to all. With their main target market being students, they value affordability critically and are devoted to creating an affordable and sustainable platform for students interested in badminton.
+
 
 ### Team:
 
