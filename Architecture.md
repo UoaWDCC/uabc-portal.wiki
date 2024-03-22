@@ -11,8 +11,11 @@
 │   │   └── **/page.tsx
 │   ├── components
 │   │   └── **/*.tsx
+│   ├── db
+│   │   ├── schema
+│   │   └── index.tsx
 │   ├── hooks
-│   │   └── query
+│   │   ├── query
 │   │   └── **/use*.ts
 │   ├── lib
 │   ├── stores
@@ -20,12 +23,9 @@
 │   ├── stories
 │   │   └── **/*.stories.ts
 │   └── env.mjs
-├── prisma
-│   └── schema.prisma
 ├── public
 ├── README.md
-├── package.json
-└── pnpm-lock.yaml
+└── package.json
 ```
 
 ## Rationale
