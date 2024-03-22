@@ -49,8 +49,8 @@ https://education.github.com/git-cheat-sheet-education.pdf
 - [Zustand](https://docs.pmnd.rs/zustand/getting-started/introduction)
 - [Tanstack Query](https://tanstack.com/query/latest)
 
-- [Prisma](https://www.prisma.io/docs)
-- [NextAuth](https://next-auth.js.org/)
+- [Drizzle](https://orm.drizzle.team/docs/overview)
+- [NextAuth](https://authjs.dev/getting-started/introduction)
 
 ### Component Documentation
 - [Storybook](https://storybook.js.org/docs/writing-stories)
