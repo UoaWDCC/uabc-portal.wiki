@@ -13,6 +13,7 @@
 `destructive` ![#destructive](https://via.placeholder.com/15/af3737/000000?text=) \
 `destructive-foreground` ![#destructive-foreground](https://via.placeholder.com/15/fafafa/000000?text=)
 
+## Wireframe
 
 ## Figma
 https://www.figma.com/file/bVdkB0E9eImoWzV0GNOGDs/Mobile-Design?type=design&node-id=0%3A1&mode=design&t=m969ZvNf1p9qa3LM-1
