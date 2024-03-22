@@ -16,6 +16,9 @@ VS Code is recommended for its excellent support for JavaScript and React.
 ### [pnpm](https://pnpm.io/installation)
 While npm is bundled with Node.js, we use `pnpm` for its efficiency.
 
+### [Postman](https://www.postman.com/downloads/)
+Postman is great for testing APIs
+
 ### [Github Desktop](https://desktop.github.com) / [GitKraken](https://www.gitkraken.com) (OPTIONAL)
 You can install either Github Desktop or GitKraken. These programs allow you to easily do version control without the CLI.
 
