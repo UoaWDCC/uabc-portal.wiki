@@ -52,7 +52,16 @@ To submit your changes for approval, you have to create a pull request. To do th
 Select your branch as the `compare` branch
 <img width="953" alt="image" src="https://github.com/UoaWDCC/uabc-portal/assets/119282717/8a857924-156a-4df5-9a74-26320cb5b220">
 
-and in the description, enter `closes #112`, where the number `112` corresponds to your ticket number.
+and in the description, enter `closes #112`. Replace the number `112` with your ticket number. This links your ticket to the PR.
 <img width="645" alt="image" src="https://github.com/UoaWDCC/uabc-portal/assets/119282717/21b37f03-6144-4edf-8501-de81850621ba">
 
 You should see in the sidebar that the PR is now linked to the issue
+<img width="254" alt="image" src="https://github.com/UoaWDCC/uabc-portal/assets/119282717/c5c6737b-908c-4365-ab3c-05bc8a82c6ae">
+
+### Step 5: Merging your changes
+Once you have committed all desired changes, get someone else to review your code. This should be someone who has not worked on the branch before so we can identify any coding mistakes.
+
+<img width="757" alt="image" src="https://github.com/UoaWDCC/uabc-portal/assets/119282717/a372382e-8e9c-46bf-a8c8-0f1c7167de9c">
+
+
+If all status checks pass, congrats! You can now merge your code!
