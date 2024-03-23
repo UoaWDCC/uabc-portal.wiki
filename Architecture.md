@@ -12,8 +12,8 @@
 │   ├── components
 │   │   └── **/*.tsx
 │   ├── db
-│   │   ├── schema
-│   │   └── index.tsx
+│   │   ├── schema.ts
+│   │   └── index.ts
 │   ├── hooks
 │   │   ├── query
 │   │   └── **/use*.ts
@@ -22,6 +22,7 @@
 │   │   └── **/*.ts
 │   ├── stories
 │   │   └── **/*.stories.ts
+│   └── types
 │   └── env.mjs
 ├── public
 ├── README.md
