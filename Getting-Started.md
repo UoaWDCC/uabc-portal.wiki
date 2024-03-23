@@ -22,14 +22,54 @@ Postman is great for testing APIs
 ### [Github Desktop](https://desktop.github.com) / [GitKraken](https://www.gitkraken.com) (OPTIONAL)
 You can install either Github Desktop or GitKraken. These programs allow you to easily do version control without the CLI.
 
-## How to run the project?
+## Running the project
 To get started with the project, follow these steps:
 
-1. Clone the repository using `git clone https://github.com/UoaWDCC/uabc-portal.git`.
-2. Navigate to the project directory and run `pnpm install` to install dependencies.
-3. Start the development server with `pnpm dev`. This will serve your app on `http://localhost:3000`.
+Clone the repository
+```bash
+git clone https://github.com/UoaWDCC/uabc-portal.git
+```
 
-Remember to check the `README.md` file in the repository for more detailed instructions and guidelines.
+Navigate to the project root and install dependencies.
+```bash
+pnpm install
+```
+
+Create the .env file and update the relevant fields
+
+```bash
+cp .env-example .env
+```
+* DATBASE_URL
+* GOOGLE_CLIENT_ID
+* GOOGLE_CLIENT_SECRET
+* NEXTAUTH_URL
+* NEXTAUTH_SECRET
+* ENVIRONMENT
+
+
+Then, run the development server:
+
+```bash
+pnpm dev
+```
+
+The app is running on [http://localhost:3000](http://localhost:3000).
+
+## Other useful commands:
+Run this open up storybook for component documentation.
+```bash
+pnpm storybook
+```
+Run this to bring up Drizzle Studio (This is a very useful database viewer)
+```bash
+pnpm drizzle-kit studio
+```
+
+Run this to push your schema changes to the database
+```bash
+pnpm db:push
+```
 
 ***
 ## Version control
