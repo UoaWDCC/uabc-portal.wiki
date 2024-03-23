@@ -22,7 +22,7 @@
 │   │   └── **/*.ts
 │   ├── stories
 │   │   └── **/*.stories.ts
-│   └── types
+│   ├── types
 │   └── env.mjs
 ├── public
 ├── README.md
