@@ -29,4 +29,24 @@
 └── package.json
 ```
 
+`app` -- this is where all the pages live. A page is denoted by a file name `page.tsx`. Routing is done based on the file tree. i.e. `app/hello/page.tsx` would lead to the route `localhost:3000/hello`.
+
+`app/api` -- this is where the api endpoints are. They are denoted by a file named `route.ts`. We export our `GET`, `POST`, `PATCH`, `DELETE` etc. functions to be consumed.
+
+`components` -- react components
+
+`db` -- database files. The drizzle client is exported from `@/db` (index.ts). `schema.ts.` defines the schema of our pgsql database (the tables, columns and relations).
+
+`hooks` -- custom react hooks. All hooks are prefixed with the `use` keyword. the `hooks/query` folder is for tanstack query hooks.
+
+`lib` -- utility functions and other stuff
+
+`stores` -- external state stores
+
+`stories` -- storybook component documentation
+
+`types` -- typescript types
+
+`public` -- public assets
+
 ## Rationale
