@@ -97,6 +97,6 @@ You can also use this [cheat sheet](https://education.github.com/git-cheat-sheet
 ### Component Documentation
 - [Storybook](https://storybook.js.org/docs/writing-stories)
 
-### Coding guidelines
+### Other reads
 - [Naming Conventions](https://github.com/kettanaito/naming-cheatsheet)
 - [React best practices and design principles](https://alexkondov.com/tao-of-react/#name-components)
