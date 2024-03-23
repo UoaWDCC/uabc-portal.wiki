@@ -22,6 +22,8 @@ Postman is great for testing APIs
 ### [Github Desktop](https://desktop.github.com) / [GitKraken](https://www.gitkraken.com) (OPTIONAL)
 You can install either Github Desktop or GitKraken. These programs allow you to easily do version control without the CLI.
 
+***
+
 ## Running the project
 To get started with the project, follow these steps:
 
@@ -55,6 +57,8 @@ pnpm dev
 ```
 
 The app is running on [http://localhost:3000](http://localhost:3000).
+
+***
 
 ## Other useful commands:
 Run this open up storybook for component documentation.
