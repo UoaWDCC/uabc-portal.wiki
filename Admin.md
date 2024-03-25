@@ -14,9 +14,9 @@ Open up the ticket and assign yourself.
 
 To start working on a ticket, you need to create a branch. This is where all your changes will be made.
 
-To create a branch, use `git checkout -b <your-branch-name>`
+To create a branch, use `git checkout -b <UABC-123-your-branch-name>`
 
-Where `<your-branch-name>` is an appropriate name that describes the ticket. Note that the branch name should be lowercase and hyphenated.
+Where `123` describes the ticket number that you are working on and `your-branch-name` is an appropriate name that describes the ticket. Note that the branch name should be lowercase and hyphenated.
 
 
 ### Step 3. Committing your changes
