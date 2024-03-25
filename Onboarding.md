@@ -91,7 +91,7 @@ You can also use this [cheat sheet](https://education.github.com/git-cheat-sheet
 - [Zustand](https://docs.pmnd.rs/zustand/getting-started/introduction)
 - [Tanstack Query](https://tanstack.com/query/latest)
 
-- [Drizzle](https://orm.drizzle.team/docs/overview)
+- [Drizzle](https://orm.drizzle.team/docs/overview) (using PostgreSQL)
 - [NextAuth](https://authjs.dev/getting-started/introduction)
 
 ### Component Documentation
