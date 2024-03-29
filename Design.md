@@ -5,7 +5,7 @@
 `secondary` ![#secondary](https://via.placeholder.com/15/dce1e9/000000?text=) \
 `secondary-foreground` ![#secondary-foreground](https://via.placeholder.com/15/0d0d0d/000000?text=)
 
-`tertiary` ![#tertiary](https://via.placeholder.com/15/667997/000000?text=) \
+`tertiary` ![#tertiary](https://via.placeholder.com/15/58677D/000000?text=) \
 `tertiary-foreground` ![#tertiary](https://via.placeholder.com/15/fafafa/000000?text=)
 
 `neutral` ![#neutral](https://via.placeholder.com/15/d1d1d1/000000?text=)
