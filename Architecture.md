@@ -11,13 +11,13 @@
 │   │   └── **/page.tsx
 │   ├── components
 │   │   └── **/*.tsx
-│   ├── db
-│   │   ├── schema.ts
-│   │   └── index.ts
 │   ├── hooks
 │   │   ├── query
 │   │   └── **/use*.ts
 │   ├── lib
+│   │   └── db
+│   │       ├── schema.ts
+│   │       └── index.ts
 │   ├── stores
 │   │   └── **/*.ts
 │   ├── stories
