@@ -29,3 +29,8 @@ Responsive breakpoints:
 | lg         | 1024px+ | Fluid   | 840px  |
 | xl         | 1280px+ | 200px   | Fluid  |
 | 2xl        | 1400px+ | Fluid   | 1000px |
+
+Generally the gutter / spacing between items is 16px.
+The height and width of elements are fixed to 8px grid.
+
+However, this may vary with across different components, please refer to the Figma design for specifics.
