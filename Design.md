@@ -17,3 +17,15 @@
 
 ## Figma
 https://www.figma.com/file/bVdkB0E9eImoWzV0GNOGDs/Mobile-Design?type=design&node-id=0%3A1&mode=design&t=m969ZvNf1p9qa3LM-1
+
+### General design guidelines
+
+Responsive breakpoints:
+| Breakpoint | Size    | Margins | Body   |
+| ---------- | ------- | ------- | ------ |
+| DEFAULT    | 0-639px | 16px    | Fluid  |
+| sm         | 640px+  | 32px    | Fluid  |
+| md         | 768px+  | 32px    | Fluid  |
+| lg         | 1024px+ | Fluid   | 840px  |
+| xl         | 1280px+ | 200px   | Fluid  |
+| 2xl        | 1400px+ | Fluid   | 1000px |
