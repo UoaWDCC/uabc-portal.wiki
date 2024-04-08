@@ -21,7 +21,7 @@ https://www.figma.com/file/bVdkB0E9eImoWzV0GNOGDs/Mobile-Design?type=design&node
 ### General design guidelines
 
 Responsive breakpoints:
-| Breakpoint | Size    | Margins | Body   |
+| Breakpoint | Size    | x-Margins | Body   |
 | ---------- | ------- | ------- | ------ |
 | DEFAULT    | 0-639px | 16px    | Fluid  |
 | sm         | 640px+  | 32px    | Fluid  |
@@ -30,15 +30,17 @@ Responsive breakpoints:
 | xl         | 1280px+ | 200px   | Fluid  |
 | 2xl        | 1400px+ | Fluid   | 1000px |
 
-The top margin is usually 40px / 16px\
-The bottom margin is is 40px
+For most pages,
 
-Generally the spacing between components is 16px, or less commonly 24px.
+The top margin is 40px / 16px\
+The bottom margin is 40px
+
+The spacing between components is 16px, or less commonly 24px.
 The height and width of elements are fixed to a 8px grid.
 
 The inline padding for text is px-6 and py-4.
 
-However, this may vary with across different components, please refer to the Figma design for specifics.
+However, this may vary with across different components and pages, so please refer to the Figma design for specifics.
 
 ### Fonts
 ![image](https://github.com/UoaWDCC/uabc-portal/assets/119282717/013df808-17fb-4626-be9f-f1dfdbf3f29f)
