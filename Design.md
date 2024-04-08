@@ -33,7 +33,7 @@ Responsive breakpoints:
 For most pages,
 
 The top margin is 40px / 16px\
-The bottom margin is 40px
+The bottom margin is 32px
 
 The spacing between components is 16px, or less commonly 24px.
 The height and width of elements are fixed to a 8px grid.
