@@ -30,9 +30,12 @@ Responsive breakpoints:
 | xl         | 1280px+ | 200px   | Fluid  |
 | 2xl        | 1400px+ | Fluid   | 1000px |
 
-The top margin is usually 40px / 16px
+The top margin is usually 40px / 16px\
 The bottom margin is is 40px
-Generally for each page the gutter / spacing between items is 16px.
+
+Generally the spacing between components is 16px, or less commonly 24px.
 The height and width of elements are fixed to a 8px grid.
+
+The inline padding for text is px-6 and py-4.
 
 However, this may vary with across different components, please refer to the Figma design for specifics.
