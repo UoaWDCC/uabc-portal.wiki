@@ -39,3 +39,15 @@ The height and width of elements are fixed to a 8px grid.
 The inline padding for text is px-6 and py-4.
 
 However, this may vary with across different components, please refer to the Figma design for specifics.
+
+### Fonts
+![image](https://github.com/UoaWDCC/uabc-portal/assets/119282717/013df808-17fb-4626-be9f-f1dfdbf3f29f)
+
+Here are the list of font-presets in Figma (so far). The numbers refer to font-size/line-height, and follow the tailwind font presets.
+
+e.g.\
+`text-lg`: 18/28\
+`text-base` (default): 16/24\
+`text-sm`: 14/20
+
+Also notice the font-weight, which is the same as tailwind naming. `font-normal` / `font-medium` etc.
