@@ -64,4 +64,9 @@ Moreover, integrating with AWS services introduces us to a broad spectrum of too
 - Pay-as-you-go pricing model for future scalability
 ### Cons:
 - Initial learning curve may require some time investment
-- Rate limits may affect high-volume email sending, requiring strategic planning
+- Testing limit of 200 emails per day in sandbox
+
+
+###references
+https://aws.amazon.com/ses/pricing/#:~:text=custom%20estimate%20now%C2%A0%C2%BB-,AWS%20Free%20Tier,-As%20part%20of
+https://docs.aws.amazon.com/ses/latest/dg/request-production-access.html
