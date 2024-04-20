@@ -53,7 +53,7 @@
 
 
 
-## Amazon Simple Email Services (SES)
+## Project Email Services (SES)
 We've opted for Amazon SES as our email service provider. With Amazon SES, we benefit from a complimentary 12-month period of service, providing ample time to explore its capabilities. It's backed by extensive documentation and a thriving community of users, offering invaluable support and insights.
 Moreover, integrating with AWS services introduces us to a broad spectrum of tools, enriching our skill set for future projects. Despite its initial learning curve, Amazon SES proves to be a reliable and scalable solution, ideal for projects of any scale.
 
