@@ -67,6 +67,6 @@ Moreover, integrating with AWS services introduces us to a broad spectrum of too
 - Testing limit of 200 emails per day in sandbox
 
 
-###references
+### references
 https://aws.amazon.com/ses/pricing/#:~:text=custom%20estimate%20now%C2%A0%C2%BB-,AWS%20Free%20Tier,-As%20part%20of
 https://docs.aws.amazon.com/ses/latest/dg/request-production-access.html
