@@ -22,8 +22,11 @@
 │   │   └── **/*.ts
 │   ├── stories
 │   │   └── **/*.stories.ts
+│   ├── tests
 │   ├── types
-│   └── env.mjs
+│   └── env.ts
+├── playwright
+│   └── **/*.test.ts
 ├── public
 ├── README.md
 └── package.json
@@ -45,13 +48,15 @@
 
 `stories` -- storybook component documentation
 
+`tests` -- utils for unit & integration tests
+
 `types` -- typescript types
+
+`playwright` -- e2e tests
 
 `public` -- public assets
 
-## Rationale
-
-
+# Rationale
 
 ## Project Email Services (SES)
 We've opted for Amazon SES as our email service provider. With Amazon SES, we benefit from a complimentary 12-month period of service, providing ample time to explore its capabilities. It's backed by extensive documentation and a thriving community of users, offering invaluable support and insights.
