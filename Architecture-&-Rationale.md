@@ -7,6 +7,7 @@ Moreover, integrating with AWS services introduces us to a broad spectrum of too
 - Extensive documentation and community support
 - Complimentary 12-month free tier, including 3000 messages per month
 - Pay-as-you-go pricing model for future scalability
+
 **Cons:**
 - Initial learning curve may require some time investment
 - Testing limit of 200 emails per day in sandbox
