@@ -53,3 +53,7 @@
 `playwright` -- e2e tests
 
 `public` -- public assets
+
+## Database Schema
+![image](https://github.com/UoaWDCC/uabc-portal/assets/119282717/2b61a42f-6c6d-4b0c-8ecb-32c7f5969494)
+Last updated (28/05/2024)
