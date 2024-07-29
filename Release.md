@@ -22,6 +22,7 @@ git push origin v1.0.0
 
 ### 3. Deploy the Release
 Trigger Deployment: Use CI/CD pipeline or scripts to deploy the tagged version.
+
 Verify: Ensure the release is functioning as expected.
 
 ### 4. Document the Release
