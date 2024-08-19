@@ -7,8 +7,7 @@ Merge Changes: Confirm all changes are merged into the main branch.
 Update Docs: Refresh any relevant documentation.
 
 ### 2. Create a Git Tag
-Commit Changes:
-
+Commit Changes (if any):
 ```bash
 git add .
 git commit -m "Prepare for release v1.0.0"
