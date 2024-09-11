@@ -34,9 +34,3 @@ Deploy Previous Tag:
 git checkout v0.9.0
 # Deploy this version manually
 ```
-
-Revert Commits:
-```bash
-git revert <commit-hash>
-git push origin main
-```
