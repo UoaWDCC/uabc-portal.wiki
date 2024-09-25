@@ -30,13 +30,5 @@ Release Notes: Include version number, release date, new features, bug fixes, an
 ### 5. Rollback if Needed
 Deploy Previous Tag:
 
-```bash
-# Checkout the previous tag
-git checkout v0.9.0
-
-# Create a new tag for the rollback version
-git tag -a v1.0.1 -m "Rollback to version v0.9.0"
-
-# Push the new rollback tag
-git push origin v1.0.1
+Simply re-run the deploy-prod workflow corresponding to the previous tag.
 ```
