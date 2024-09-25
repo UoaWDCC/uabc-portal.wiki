@@ -31,4 +31,7 @@ Release Notes: Include version number, release date, new features, bug fixes, an
 Deploy Previous Tag:
 
 Simply re-run the deploy-prod workflow corresponding to the previous tag.
+
+![image](https://github.com/user-attachments/assets/25029901-8b69-4596-907c-ef8c3a2a827c)
+
 ```
